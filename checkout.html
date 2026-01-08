@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1> TORAS STORE</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="checkout.html">Checkout</a>
+  </nav>
+</header>
+
+<h2 class="page-title">Checkout</h2>
+
+<form onsubmit="placeOrder(); return false;">
+  <input type="text" placeholder="الاسم" required><br>
+  <input type="text" placeholder="العنوان" required><br>
+  <input type="tel" placeholder="رقم الموبيل" required><br>
+  <select required>
+    <option>الدفع عند الاستلام</option>
+  </select><br>
+  <button type="submit">تأكيد الطلب</button>
+</form>
+
+<footer>
+  &copy; 2026 Toras Store
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
